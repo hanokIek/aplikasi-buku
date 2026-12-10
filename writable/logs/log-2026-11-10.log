@@ -1,0 +1,57 @@
+DEBUG - 2026-11-10 15:39:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-11-10 15:39:29 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Model.php(298): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\app\Controllers\Auth.php(27): CodeIgniter\BaseModel->first()
+#7 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(974): App\Controllers\Auth->attempt()
+#8 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Model.php(298): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\app\Controllers\Auth.php(27): CodeIgniter\BaseModel->first()
+#6 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(974): App\Controllers\Auth->attempt()
+#7 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\tugas_tabel_buku\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-11-10 15:39:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(298): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Auth.php(27): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->attempt()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\tugas_tabel_buku\\public\\index.php')
+DEBUG - 2026-11-10 15:39:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-10 15:39:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-10 15:39:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-10 15:41:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-10 15:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-11-10 15:47:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

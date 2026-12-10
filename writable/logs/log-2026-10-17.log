@@ -1,0 +1,1245 @@
+ERROR - 2026-10-17 04:15:31 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 04:15:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 04:15:36 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 04:15:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:26:49 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:26:58 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:27:04 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:27:26 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:27:27 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:30:20 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:30:31 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:30:35 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:30:36 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 04:35:08 --> ErrorException: Undefined variable $no
+[Method: GET, Route: mahasiswa]
+in APPPATH\Views\mahasiswa\index.php on line 28.
+ 1 APPPATH\Views\mahasiswa\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\Mahasiswa.php(24): view()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 04:38:57 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 04:38:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 05:03:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+ERROR - 2026-10-17 05:04:56 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+ERROR - 2026-10-17 09:24:52 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 09:24:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\Mahasiswa.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 10:09:06 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\BukuController.php(15): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\BukuController->index()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\BukuController.php(15): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\BukuController->index()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 10:09:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: buku]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\BukuController.php(15): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\BukuController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 11:17:13 --> Error connecting to the database: ErrorException: mysqli::real_connect(): Error while reading greeting packet. PID=11184 in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(195): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(615): CodeIgniter\Model->doFind()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(53): CodeIgniter\BaseModel->find()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->edit()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#14 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#15 {main}
+
+Next mysqli_sql_exception: MySQL server has gone away in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(195): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(615): CodeIgniter\Model->doFind()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(53): CodeIgniter\BaseModel->find()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->edit()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(195): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(615): CodeIgniter\Model->doFind()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(53): CodeIgniter\BaseModel->find()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->edit()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 11:17:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: MySQL server has gone away
+[Method: GET, Route: buku/edit/12]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(195): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(615): CodeIgniter\Model->doFind()
+ 5 APPPATH\Controllers\Buku.php(53): CodeIgniter\BaseModel->find()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Buku->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+ERROR - 2026-10-17 11:18:42 --> Error connecting to the database: ErrorException: mysqli::real_connect(): Error while reading greeting packet. PID=1872 in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(2874): CodeIgniter\Database\BaseConnection->query()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(1207): CodeIgniter\Model->doDelete()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(75): CodeIgniter\BaseModel->delete()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->delete()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#14 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#15 {main}
+
+Next mysqli_sql_exception: MySQL server has gone away in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(2874): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(1207): CodeIgniter\Model->doDelete()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(75): CodeIgniter\BaseModel->delete()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->delete()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseBuilder.php(2874): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\BaseModel.php(1207): CodeIgniter\Model->doDelete()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\app\Controllers\Buku.php(75): CodeIgniter\BaseModel->delete()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(974): App\Controllers\Buku->delete()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2026-10-17 11:18:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: MySQL server has gone away
+[Method: POST, Route: buku/delete/12]
+in SYSTEMPATH\Database\BaseConnection.php on line 601.
+ 1 SYSTEMPATH\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(2874): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(444): CodeIgniter\Database\BaseBuilder->delete()
+ 4 SYSTEMPATH\BaseModel.php(1207): CodeIgniter\Model->doDelete()
+ 5 APPPATH\Controllers\Buku.php(75): CodeIgniter\BaseModel->delete()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Buku->delete()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:54:42 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:54:55 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:56:11 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:56:15 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:56:26 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:56:34 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa/edit/8]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:59:20 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa/tambah]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 11:59:24 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa/tambah]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:00:15 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:00:16 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:01:42 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:02:21 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:02:21 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:03:44 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:04:38 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:04:52 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:04:53 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 12:07:46 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: GET, Route: mahasiswa/tambah]
+in APPPATH\Controllers\Mahasiswa.php on line 2.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 5 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 7 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+DEBUG - 2026-10-17 12:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 12:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-17 13:24:06 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:200
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php(200): mysqli->real_connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MySQLi\Connection.php:230
+Stack trace:
+#0 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(550): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(792): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1709): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\BaseConnection.php(1729): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#5 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+#8 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run()
+#11 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 C:\Users\PC\Desktop\tes.php\si_hanok_iek\system\Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 C:\Users\PC\Desktop\tes.php\si_hanok_iek\spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+CRITICAL - 2026-10-17 13:50:02 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 13:50:19 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 13:57:05 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 13:57:11 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+DEBUG - 2026-10-17 13:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-10-17 13:57:57 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:04:06 --> ErrorException: Undefined variable $routes
+[Method: GET, Route: register]
+in APPPATH\Controllers\Auth.php on line 84.
+ 1 APPPATH\Controllers\Auth.php(84): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\app\\Controllers\\Auth.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 6 SYSTEMPATH\Router\Router.php(792): class_exists()
+ 7 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 8 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle()
+ 9 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+DEBUG - 2026-10-17 14:07:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-17 14:13:21 --> Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 294.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(294): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 8 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 9 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+10 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:13:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_pweb2.users' doesn't exist
+[Method: POST, Route: register]
+in SYSTEMPATH\Database\BaseConnection.php on line 860.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 2 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 4 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 5 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 6 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+ 7 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:13:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 304.
+ 1 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 6 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 8 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+10 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:13:21 --> [Caused by] mysqli_sql_exception: Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 294.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(294): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 8 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 9 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+10 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+DEBUG - 2026-10-17 14:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-17 14:15:40 --> Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 294.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(294): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 8 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 9 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+10 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:15:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_pweb2.users' doesn't exist
+[Method: POST, Route: register]
+in SYSTEMPATH\Database\BaseConnection.php on line 860.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 2 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 4 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 5 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 6 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+ 7 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:15:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 304.
+ 1 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 6 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 8 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+ 9 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+10 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+CRITICAL - 2026-10-17 14:15:40 --> [Caused by] mysqli_sql_exception: Table 'db_pweb2.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 294.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(294): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Validation\Rules.php(178): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\Validation\StrictRules\Rules.php(189): CodeIgniter\Validation\Rules->is_unique()
+ 7 SYSTEMPATH\Validation\Validation.php(321): CodeIgniter\Validation\StrictRules\Rules->is_unique()
+ 8 SYSTEMPATH\Validation\Validation.php(198): CodeIgniter\Validation\Validation->processRules()
+ 9 SYSTEMPATH\Controller.php(138): CodeIgniter\Validation\Validation->run()
+10 APPPATH\Controllers\Auth.php(27): CodeIgniter\Controller->validate()
+11 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->store()
+12 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController()
+13 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest()
+14 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+16 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+17 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PC\\Desktop\\tes.php\\si_hanok_iek\\public\\index.php')
+DEBUG - 2026-10-17 14:19:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:20:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:22:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:26:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:29:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:30:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:30:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:31:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:31:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:32:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:33:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:33:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:34:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:34:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:35:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:41:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:41:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:41:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:41:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 14:57:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:01:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:04:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:04:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:04:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:04:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-17 15:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
